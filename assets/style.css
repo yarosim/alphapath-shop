@@ -48,3 +48,6 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;f
 
 @media (max-width:700px){.nav nav a:nth-child(n+3){display:none}.logo{font-size:1rem}.hmosaic{order:0;grid-template-columns:1fr 1fr;transform:none}.hmosaic img:nth-child(n+3){display:none}.hmosaic img:nth-child(2n){transform:none}.hero{padding:40px 0}}
 .vals input:disabled+span{cursor:not-allowed}
+
+.cbody{position:relative}.badge{display:inline-block;background:#e8a33d;color:#111;font-weight:700;font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px;margin-right:6px}
+.badge{align-self:flex-start;width:auto}
