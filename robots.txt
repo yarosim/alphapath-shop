@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yarosim.github.io/alphapath-shop/sitemap.xml
