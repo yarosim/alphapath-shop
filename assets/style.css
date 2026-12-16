@@ -53,7 +53,7 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;f
 .badge{align-self:flex-start;width:auto}
 
 /* v8: category accent colors moved from inline style attributes to data-a (CSP: no inline styles) */
-[data-a="e8a33d"]{--a:#e8a33d}
+[data-a="e8a33d"]{--a:#e8a33d}[data-a="f2b134"]{--a:#f2b134}
 [data-a="7aa35a"]{--a:#7aa35a}
 [data-a="4f7cff"]{--a:#4f7cff}
 [data-a="3fa7d6"]{--a:#3fa7d6}
@@ -61,3 +61,5 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;f
 [data-a="8b8fd6"]{--a:#8b8fd6}
 [data-a="2ec4a6"]{--a:#2ec4a6}
 .legalnav a{margin:0 6px}
+
+[hidden]{display:none!important}
