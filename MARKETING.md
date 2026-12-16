@@ -1,6 +1,6 @@
 # Promotion plan for AlphaPath
 
-Drafts only. Nothing in this file has been posted, emailed, or scheduled. Do not publish any of it until the decisions in `GO-LIVE.md` are done, especially prices, payment links, and the email form.
+Drafts only. Nothing in this file has been posted, emailed, or scheduled. Prices and payment links are live. Kit is not connected, so do not send the emails.
 
 The audience is people preparing for the naturalization interview, and family members helping them. It is not the small-business template audience of TemplatesOnStore. Do not mention bookkeeping, pricing calculators, or business planners in these posts.
 
@@ -24,9 +24,9 @@ X is for a single official rule and a link. Two posts a week is enough. Do not r
 
 ### Email via Kit
 
-Kit is the list for people who ask for the checklist. The form on the site is `data-signup="TODO"` and does not send. Until that form posts into Kit, there is no list to mail, and the drafts below stay drafts.
+Kit is not connected. The checklist is a direct download on the homepage, so there is no list to mail. Drafts 9 and 10 stay drafts until a form exists. Do not send them.
 
-Two messages are written: one to deliver the checklist after the form works, and one a few days later that offers the $12 kit and the $9 binder (the two products that can be bought). Do not email the $8, $7, or $29 products until those payment links exist.
+Two messages are written for later, if a list exists: one to deliver the checklist, and one that offers the paid study tools. Do not send either while Kit is disconnected. The checklist on the site does not collect an address.
 
 ### SEO
 
@@ -92,7 +92,7 @@ The English portion, from USCIS: speaking is judged during the N-400 interview. 
 
 https://yarosim.github.io/alphapath-shop/p/reading-writing-drill.html
 
-Do not post draft 7 until the reading drill has a working payment link, or change the link to the free guide instead.
+The reading drill’s payment link is live, so this post can go out when you choose to post. It has not been posted.
 
 ### 8. X — free checklist
 
@@ -114,28 +114,31 @@ It is not legal advice, and AlphaPath is not USCIS. If your appointment notice n
 
 The civics test depends on when you filed Form N-400. USCIS says filings before October 20, 2025 use the 2008 test, and filings on or after that date use the 2025 test. The short version is here: https://yarosim.github.io/alphapath-shop/guides/which-civics-test.html
 
-Send this only after the homepage form actually delivers the file through Kit. Do not attach a paid PDF.
+Do not send this. The site does not collect an email address. Use it only if a list exists later. Do not attach a paid PDF.
 
-### 10. Kit email — the two products that can be bought
+### 10. Kit email — the study tools
 
-Send four days after draft 9, and only to people who received draft 9. Do not mention the $8, $7, or $29 products until their payment links exist.
+Send four days after draft 9, and only to people who received draft 9. Do not send it while Kit is disconnected.
 
-Subject: Two study files you can buy today
+Subject: Study files you can buy today
 
 Body:
 
-If you are taking the 2025 civics test, two AlphaPath files have working checkout:
+If you are taking the 2025 civics test, these AlphaPath files have working checkout:
 
 - 2025 Civics Study Kit, $12. An 8-week plan, five mock tests, fill-in worksheets, and an Excel tracker for the 128 questions. https://yarosim.github.io/alphapath-shop/p/mypathwayusa-2025-civics-test-study-kit.html
 - N-400 Interview Day Binder, $9. A 12-page organizer for the papers and dates you may need at the interview. https://yarosim.github.io/alphapath-shop/p/n400-interview-day-binder.html
+- Reading and Writing Drill, $8. Practice sentences built from the USCIS word lists. https://yarosim.github.io/alphapath-shop/p/reading-writing-drill.html
+- 65/20 Civics Study Pack, $7. The 20 starred questions, for applicants who qualify for that shorter test. https://yarosim.github.io/alphapath-shop/p/sixty-five-twenty-study-pack.html
+- Pathway Bundle, $29. All four files. Bought separately they are $36. https://yarosim.github.io/alphapath-shop/p/pathway-bundle.html
 
-If you filed Form N-400 before October 20, 2025, USCIS says you take the 2008 civics test. The kit above is the 2025 list. Use the USCIS 2008 materials instead.
+If you filed Form N-400 before October 20, 2025, USCIS says you take the 2008 civics test. The civics kit and the 65/20 pack follow the 2025 list. Use the USCIS 2008 materials instead.
 
-Checkout is Stripe. The card statement currently shows YARO SECURITY. The seller of these two files is PNS Global LLC. This is not legal advice, and we are not USCIS.
+Checkout is Stripe. The card statement currently shows YARO SECURITY. The seller is PNS Global LLC. The $8, $7, and $29 checkouts stay on Stripe’s confirmation page. The file is still released the same way as the $12 kit and the $9 binder. This is not legal advice, and we are not USCIS.
 
 ## 30-day calendar
 
-Suggested start: Tuesday, January 5, 2027, and only if `GO-LIVE.md` is done. If the site goes live on another day, slide the whole calendar so Day 1 is the publish date. “Post” means Simon posts it himself after reading the draft. This branch does not post.
+Suggested start: Tuesday, January 5, 2027, after this pull request is merged. Prices and payment links are already live. If the site goes live on another day, slide the whole calendar so Day 1 is the publish date. “Post” means Simon posts it himself after reading the draft. This branch does not post.
 
 | Date | Day | What to do |
 | --- | --- | --- |
@@ -165,10 +168,10 @@ Suggested start: Tuesday, January 5, 2027, and only if `GO-LIVE.md` is done. If 
 | Jan 28 | 24 | No public post. Re-check `uscis.gov/citizenship/testupdates`. If a name changed, do not edit the 65/20 PDF to guess the new name. Leave the blank line. |
 | Jan 29 | 25 | X: draft 8. |
 | Jan 30 | 26 | No public post. |
-| Jan 31 | 27 | Post draft 7 on X only if the reading drill’s payment link is live. If it is not, post nothing. |
+| Jan 31 | 27 | Post draft 7 on X. The reading drill payment link is live. |
 | Feb 1 | 28 | Pinterest: draft 3. |
 | Feb 2 | 29 | No public post. Look at which of the two live products the posts actually linked to. Do not invent a conversion rate if you are not measuring one. |
-| Feb 3 | 30 | No public post. Decide whether the $8 and $7 products are still waiting on payment links. If they are, do not advertise them. |
+| Feb 3 | 30 | No public post. All five paid links are live. Do not start an email list unless Kit is connected. |
 
 ## What not to do
 

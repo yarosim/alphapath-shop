@@ -17,4 +17,4 @@ Product files are in `products/`. Read `GO-LIVE.md` before connecting payment li
 
 ## Checkout
 
-Two products use existing Stripe payment links. The other buy buttons are `data-checkout="TODO"` and do not take payment. The checklist form is `data-signup="TODO"` and does not send email.
+All five paid products use live Stripe payment links. The free checklist is a direct PDF download. There is no email form.

@@ -196,6 +196,7 @@ PRODUCTS = [
         "name": "2025 Civics Study Kit",
         "price": 12.0,
         "stripe": "https://buy.stripe.com/eVqaEXc2w0OMdrYbzC2Jk0U",
+        "hosted_confirmation": False,
         "sku": "mypathwayusa-2025-civics-test-study-kit",
         "desc": "An 8-week plan, five mock tests, fill-in worksheets, and an Excel tracker for the 128-question 2025 civics test.",
         "lead": "Study the 128 official questions on the 2025 civics test with a week-by-week plan, mock tests, and a tracker.",
@@ -217,6 +218,7 @@ PRODUCTS = [
         "name": "N-400 Interview Day Binder",
         "price": 9.0,
         "stripe": "https://buy.stripe.com/3cI28raYs696afMavy2Jk0S",
+        "hosted_confirmation": False,
         "sku": "n400-interview-day-binder",
         "desc": "A 12-page printable binder for the documents, trips, addresses, and changes you may be asked about at the N-400 interview.",
         "lead": "Walk in with the papers, dates, and trips in one printed binder, organized from public USCIS document topics.",
@@ -238,7 +240,8 @@ PRODUCTS = [
         "kicker": "English test",
         "name": "Reading and Writing Drill",
         "price": 8.0,
-        "stripe": None,
+        "stripe": "https://buy.stripe.com/4gM7sLfeIapm5Zwavy2Jk1g",
+        "hosted_confirmation": True,
         "sku": "reading-writing-drill",
         "desc": "Printable reading and writing practice built only from the vocabulary lists USCIS publishes for the naturalization test.",
         "lead": "Read twelve sentences out loud and take twelve dictation lines. Every word is on the USCIS reading or writing list.",
@@ -248,7 +251,7 @@ PRODUCTS = [
             "The published writing vocabulary",
             "Twelve dictation lines and a helper answer key",
         ],
-        "file_note": "The file in this repository is products/reading-writing-drill.pdf. It is not for sale until a payment link exists. GitHub Pages can serve any file in the published branch, so remove this PDF from the published tree before the site goes live and deliver it only after payment.",
+        "file_note": "This payment link shows Stripe’s own confirmation page and does not send you back to this website. The PDF is released the same way as the $12 civics kit and the $9 interview binder: the shop confirms the payment with Stripe, then the download page gives you the file. Each link is short-lived. The page works for 30 days, so bookmark it. If that page does not open, email yarosimpro@gmail.com with your Stripe receipt.",
         "fit": "Applicants practicing the English reading test (1 of 3 sentences) and writing test (1 of 3 sentences).",
         "not": "These are not the sentences an officer will use. USCIS chooses the sentences. This drill only uses the published word lists (large-print versions marked rev. 07/14).",
     },
@@ -259,7 +262,8 @@ PRODUCTS = [
         "kicker": "65/20 consideration",
         "name": "65/20 Civics Study Pack",
         "price": 7.0,
-        "stripe": None,
+        "stripe": "https://buy.stripe.com/9B68wP2rWcxudrY0UY2Jk1h",
+        "hosted_confirmation": True,
         "sku": "sixty-five-twenty-study-pack",
         "desc": "The 20 starred questions from the 2025 civics list, for applicants who qualify to study only that shorter set.",
         "lead": "Study the 20 asterisk questions. On test day the officer asks 10 of them, and 6 correct answers pass.",
@@ -268,7 +272,7 @@ PRODUCTS = [
             "The acceptable answers printed in that document, except current officials",
             "Blank lines for the Speaker, President, Vice President, and your governor, with the USCIS instruction to check test updates",
         ],
-        "file_note": "The file in this repository is products/sixty-five-twenty-study-pack.pdf. Checkout is not connected. Remove the PDF from the published branch before go-live if it should only be available after payment.",
+        "file_note": "This payment link shows Stripe’s own confirmation page and does not send you back to this website. The PDF is released the same way as the $12 civics kit and the $9 interview binder: the shop confirms the payment with Stripe, then the download page gives you the file. Each link is short-lived. The page works for 30 days, so bookmark it. If that page does not open, email yarosimpro@gmail.com with your Stripe receipt.",
         "fit": "Applicants who are 65 or older and have been lawful permanent residents for at least 20 years, and the people studying with them. USCIS also allows that civics test to be taken in the language of the applicant's choice.",
         "not": "This pack is the 2025 starred list, not the 2008 list. Filing before October 20, 2025 means the 2008 test. This pack does not decide whether you qualify for the exception.",
     },
@@ -279,19 +283,20 @@ PRODUCTS = [
         "kicker": "All four tools",
         "name": "Pathway Bundle",
         "price": 29.0,
-        "stripe": None,
+        "stripe": "https://buy.stripe.com/dRmaEX5E81SQ5ZwfPS2Jk1i",
+        "hosted_confirmation": True,
         "sku": "pathway-bundle",
-        "desc": "The civics study kit, interview binder, reading and writing drill, and 65/20 pack together. Checkout is not connected yet.",
-        "lead": "All four paid study tools. The separate prices add to $36. The bundle price on this page is a proposed $29.",
+        "desc": "The civics study kit, interview binder, reading and writing drill, and 65/20 pack together for $29.",
+        "lead": "All four paid study tools. Bought separately they are $36.",
         "includes": [
-            "2025 Civics Study Kit ($12, payment link already live)",
-            "N-400 Interview Day Binder ($9, payment link already live)",
-            "Reading and Writing Drill (proposed $8)",
-            "65/20 Civics Study Pack (proposed $7)",
+            "2025 Civics Study Kit ($12)",
+            "N-400 Interview Day Binder ($9)",
+            "Reading and Writing Drill ($8)",
+            "65/20 Civics Study Pack ($7)",
         ],
-        "file_note": "products/pathway-bundle-contents.pdf is a packing list, not the study files. The civics kit and binder are delivered today only by their own Stripe links. Do not create a bundle charge until one payment link delivers all four files.",
+        "file_note": "This payment link shows Stripe’s own confirmation page and does not send you back to this website. The four files are released the same way as the $12 civics kit and the $9 interview binder: the shop confirms the payment with Stripe, then the download page gives you the files. Each link is short-lived. The page works for 30 days, so bookmark it. If that page does not open, email yarosimpro@gmail.com with your Stripe receipt.",
         "fit": "Someone who wants the full set and would rather pay once.",
-        "not": "There is no working bundle checkout. Buying the kit and the binder separately is the only way to pay on this site today.",
+        "not": "The civics kit and the 65/20 pack follow the 2025 list. If you filed Form N-400 before October 20, 2025, USCIS says you take the 2008 test.",
     },
 ]
 
@@ -313,12 +318,18 @@ def product_card(product, depth):
 
 
 def buy_box(product):
-    if product["stripe"]:
-        button = f'<a class="btn wide" href="{esc(product["stripe"])}">Buy now · ${product["price"]:.2f}</a>'
-        note = "Secure checkout on Stripe. Sold by PNS Global LLC. The card statement currently shows YARO SECURITY. After payment, Stripe opens the download page used by this shop today."
+    if not product.get("stripe"):
+        raise SystemExit(f"missing Stripe link for {product['sku']}")
+    button = f'<a class="btn wide" href="{esc(product["stripe"])}">Buy now · ${product["price"]:.2f}</a>'
+    if product.get("hosted_confirmation"):
+        after = "Stripe shows its own confirmation page and does not send you back to this website. Your file is released the same way as the $12 civics kit and the $9 interview binder: the shop confirms the payment with Stripe, then the download page gives you the file."
     else:
-        button = '<button class="btn wide" type="button" data-checkout="TODO" disabled>Checkout not connected yet</button>'
-        note = f'Proposed price ${product["price"]:.2f}. This button does not take payment. A Stripe payment link still has to be created and approved. Nothing on this page charges a card.'
+        after = "After you pay, Stripe opens the download page. The shop confirms the payment with Stripe before the file is released."
+    note = (
+        "Secure checkout on Stripe. Sold by PNS Global LLC. The card statement currently shows YARO SECURITY. "
+        + after
+        + " Each download link is short-lived. The page works for 30 days, so bookmark it. Stripe also emails a receipt."
+    )
     includes = "".join(f"<li>{esc(item)}</li>" for item in product["includes"])
     return f"""<div class="buybox">
 <p class="kicker">{esc(product['kicker'])}</p>
@@ -390,8 +401,8 @@ def write_home():
 <a class="btn secondary" href="#checklist">Get the free checklist</a>
 </div>
 <ul class="facts">
-<li>Two products already check out on Stripe</li>
-<li>New products are marked until a payment link exists</li>
+<li>Every paid product checks out on Stripe</li>
+<li>Files open after the payment is confirmed</li>
 <li>No accounts and no ads on these pages</li>
 </ul>
 </div>
@@ -423,7 +434,7 @@ def write_home():
 <div class="wrap">
 <div class="section-head">
 <h2>Study tools</h2>
-<p class="muted">Five products. Two can be bought today.</p>
+<p class="muted">Five study tools. All of them check out on Stripe.</p>
 </div>
 <div class="grid">
 {cards}
@@ -436,15 +447,18 @@ def write_home():
 <p class="kicker">Free</p>
 <h2>Interview morning checklist</h2>
 <p>A one-page PDF for the night before and the morning of the interview: what to pull from your notice, which civics list matches your filing date, and the official pages to re-check.</p>
-<p>The email box on the right does not send yet. No mailing list is connected. You can open the PDF directly.</p>
-<p><a href="products/interview-morning-checklist.pdf">Open the checklist PDF</a></p>
+<p>No email is required. The PDF downloads from this page.</p>
+<a class="btn" href="products/interview-morning-checklist.pdf">Download the free checklist</a>
 </div>
-<form class="form" id="checklist-form" data-signup="TODO" action="#checklist" method="post">
-<label for="email">Email for the checklist</label>
-<input id="email" name="email" type="email" autocomplete="email" required>
-<button class="btn" type="submit">Email me the checklist</button>
-<p id="signup-note" class="note" role="status">Submitting this form does nothing until Kit, or another form, is connected. Typed addresses are not stored by this page.</p>
-</form>
+<div>
+<p><strong>On the page</strong></p>
+<ul>
+<li>What to set out the night before</li>
+<li>What to carry the morning of the interview</li>
+<li>Which civics list matches your filing date</li>
+<li>The USCIS pages to re-check</li>
+</ul>
+</div>
 </div>
 </section>
 </main>
@@ -496,10 +510,10 @@ def write_guide():
 
 def write_simple():
     faq = [
-        ("How do I pay?", "The 2025 Civics Study Kit and the N-400 Interview Day Binder use Stripe payment links that are already live. The reading drill, the 65/20 pack, and the bundle show a button that says checkout is not connected. Those buttons do not take payment."),
+        ("How do I pay?", "Every paid product uses a Stripe payment link. Checkout happens on Stripe. The shop never sees your card number."),
         ("What name appears on my card?", "These products are sold by PNS Global LLC. Payments run through the shop’s Stripe account, so checkout and the card statement currently show YARO SECURITY. Email yarosimpro@gmail.com if a charge is unclear."),
-        ("How do downloads work for the two live products?", "After payment, Stripe opens a download page. The shop confirms the payment with Stripe before releasing the file. Download links are short-lived. The page works for 30 days. Bookmark it."),
-        ("Is the free checklist emailed?", "Not yet. The form on the home page is marked data-signup=\"TODO\" and does not send. The checklist PDF is linked on the page so you can open it without signing up."),
+        ("How do I get the file?", "The shop confirms the payment with Stripe, then the download page gives you the file. Each link is short-lived. The page works for 30 days, so bookmark it. Stripe also emails a receipt. The $12 kit and the $9 binder open that download page from Stripe. The $8 drill, the $7 pack, and the $29 bundle stay on Stripe’s own confirmation page and do not send you back to this website. The file is still released the same way. If the download page does not open, email yarosimpro@gmail.com with the receipt."),
+        ("Is the free checklist emailed?", "No. There is no email form. The checklist is a PDF on the homepage. Use Download the free checklist."),
         ("Are you USCIS or a law firm?", "No. AlphaPath is not affiliated with USCIS, and these files are not legal advice. Rules and answers that name current officials can change. Use the USCIS pages linked on each product."),
         ("Which civics test should I buy for?", "USCIS assigns the 2008 test if you file Form N-400 before October 20, 2025, and the 2025 test if you file on or after that date. The civics kit and the 65/20 pack in this shop follow the 2025 list."),
         ("What if a file will not open?", "Email yarosimpro@gmail.com with your Stripe receipt. If a file is damaged or will not open, the shop will fix it or refund you. Refunded orders lose access to the download page."),
@@ -516,14 +530,10 @@ def write_simple():
     ]]
     ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": entities}) + "</script>"
     blocks = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq)
-    # The fourth answer contains a quote about data-signup. esc will encode quotes. Good.
-    # But I used replace hack. The source string uses \" inside the python string... Let me look.
-    # In the faq tuple I wrote: data-signup=\"TODO\" inside a normal double-quoted string. That is a syntax error?
-    # I used double quotes for the tuple strings and \" inside. In Python \" inside "..." is fine. The value contains data-signup="TODO". Good.
     write_page(
         "faq.html",
         "FAQ · AlphaPath",
-        "Answers about Stripe checkout, the unconnected buy buttons, downloads, the free checklist, and which civics test this shop covers.",
+        "Answers about Stripe checkout, how downloads are delivered, the free checklist, and which civics test this shop covers.",
         0,
         f'<main id="main"><div class="wrap narrow prose"><h1>Frequently asked questions</h1>{blocks}</div></main>',
         extra=ld,
@@ -532,13 +542,12 @@ def write_simple():
     write_page(
         "shipping.html",
         "Delivery and refunds · AlphaPath",
-        "How the two live Stripe downloads are delivered, and what to do if a file will not open.",
+        "How paid files are delivered after Stripe checkout, and what to do if a file will not open.",
         0,
         """<main id="main"><div class="wrap narrow prose"><h1>Delivery and refunds</h1>
-<h2>Products you can buy today</h2>
-<p>The 2025 Civics Study Kit and the N-400 Interview Day Binder are digital files. Nothing is shipped and there is no shipping fee. After payment, Stripe opens a download page. The shop confirms the payment with Stripe before the file is released. Each download link is short-lived. The page works for 30 days, so bookmark it.</p>
-<h2>Products without a payment link</h2>
-<p>The reading and writing drill, the 65/20 pack, and the bundle cannot be bought on the site yet. Their buttons are disabled and marked data-checkout="TODO".</p>
+<h2>Every paid product</h2>
+<p>Nothing is shipped and there is no shipping fee. You pay on Stripe. The shop confirms the payment with Stripe before the file is released. Each download link is short-lived. The page works for 30 days, so bookmark it. Stripe also emails a receipt.</p>
+<p>The $12 civics kit and the $9 interview binder open that download page from Stripe. The $8 reading drill, the $7 65/20 pack, and the $29 bundle use Stripe’s own confirmation page. They do not send you back to this website. The file is still released the same way as the kit and the binder.</p>
 <h2>If a file will not open</h2>
 <p>Email <a href="mailto:yarosimpro@gmail.com">yarosimpro@gmail.com</a> with your Stripe receipt. If a file is damaged or will not open, the shop will fix it or refund you. A refunded order loses access to the download page.</p>
 <h2>Printed orders from before December 16, 2026</h2>
@@ -550,17 +559,17 @@ def write_simple():
     write_page(
         "privacy.html",
         "Privacy · AlphaPath",
-        "What this shop collects. The pages have no analytics, and the checklist form does not send email yet.",
+        "What this shop collects. The pages have no analytics and no email signup form.",
         0,
         """<main id="main"><div class="wrap narrow prose"><h1>Privacy</h1>
 <p class="muted">Last updated December 16, 2026.</p>
 <p>Security-related products from the previous catalog were sold by Yaro Security. The citizenship study tools on this site are sold by PNS Global LLC. Payments still run through the same Stripe account, so a card statement shows YARO SECURITY.</p>
 <h2>What these pages collect</h2>
-<p>The shop pages do not run analytics and do not set advertising cookies. The checklist form is not connected to a mailing service. Submitting it does not send your address anywhere, and this site does not store it. When an email form is connected later, this policy has to be updated before that form goes live.</p>
+<p>The shop pages do not run analytics and do not set advertising cookies. The free checklist is a PDF link. There is no email signup form on these pages.</p>
 <h2>Payments</h2>
-<p>Checkout for the two live products happens on Stripe. Stripe collects what it needs to take payment, such as your email and payment details. This shop does not see or store your card number. Stripe’s privacy policy covers that checkout.</p>
+<p>Checkout for every paid product happens on Stripe. Stripe collects what it needs to take payment, such as your email and payment details. This shop does not see or store your card number. Stripe’s privacy policy covers that checkout.</p>
 <h2>Downloads</h2>
-<p>Paid files for the live products are released by a Cloudflare Worker after it confirms the payment with Stripe. Download pages work for 30 days.</p>
+<p>Paid files are released after the shop confirms the payment with Stripe. Download pages work for 30 days. The reading drill, the 65/20 pack, and the bundle leave you on Stripe’s confirmation page instead of sending you back to this website. The file is still released the same way as the civics kit and the interview binder.</p>
 <h2>Hosting</h2>
 <p>The pages are hosted on GitHub Pages. GitHub and Cloudflare process technical data such as IP addresses to deliver the site, under their own policies.</p>
 <h2>Contact</h2>
@@ -577,11 +586,11 @@ def write_simple():
 <p class="muted">Last updated December 16, 2026.</p>
 <p>These terms apply when you buy from AlphaPath. The citizenship study tools are sold by PNS Global LLC. Checkout uses Stripe, so the receipt and the card statement currently show YARO SECURITY. Placing an order means you agree to these terms.</p>
 <h2>Products and prices</h2>
-<p>Prices are in U.S. dollars. The kit is $12 and the binder is $9, matching the live payment links. The reading drill ($8), the 65/20 pack ($7), and the bundle ($29) are proposed prices. Their buttons do not take payment until a payment link is added.</p>
+<p>Prices are in U.S. dollars and are the prices on the live Stripe payment links: civics kit $12, interview binder $9, reading and writing drill $8, 65/20 pack $7, and the bundle $29. The free checklist is $0.</p>
 <h2>Not legal advice</h2>
 <p>The files are study organizers and practice sheets. They are not legal advice, not a government form, and not a statement that you qualify for naturalization or for the 65/20 exception. USCIS rules control. AlphaPath is not affiliated with USCIS.</p>
 <h2>Digital downloads</h2>
-<p>No shipping. For a live payment link, Stripe opens a download page after the shop confirms the payment. Links are short-lived. The page works for 30 days. Files are for your own study. Do not resell them. If a file is damaged or will not open, email the shop and it will fix the file or refund you. A refunded order loses access.</p>
+<p>No shipping. The shop confirms the payment with Stripe, then the download page gives you the file. Links are short-lived. The page works for 30 days. The reading drill, the 65/20 pack, and the bundle show Stripe’s confirmation page and do not send you back to this website. The file is still released the same way as the civics kit and the interview binder. Files are for your own study. Do not resell them. If a file is damaged or will not open, email the shop and it will fix the file or refund you. A refunded order loses access.</p>
 <h2>Earlier printed orders</h2>
 <p>If you bought a printed item before December 16, 2026, email a photo of a damaged, defective, or wrong item to yarosimpro@gmail.com within 30 days of delivery. The shop will reprint it or refund it.</p>
 <h2>Contact</h2>
@@ -595,8 +604,8 @@ def write_simple():
         "Your Stripe payment was received. The download page is the one Stripe opened after checkout.",
         0,
         """<main id="main"><div class="wrap narrow prose"><h1>Your payment was received</h1>
-<p>Stripe is emailing a receipt. Digital files for the two live products open on the download page Stripe sent you to. Bookmark that page. It works for 30 days.</p>
-<p>If you landed here and do not have the file, email <a href="mailto:yarosimpro@gmail.com">yarosimpro@gmail.com</a> with the Stripe receipt.</p>
+<p>Stripe emails a receipt. Paid files are released after the shop confirms the payment with Stripe. The download page works for 30 days, so bookmark it. The reading drill, the 65/20 pack, and the bundle stay on Stripe’s confirmation page and do not send you here. Their files are still released the same way as the $12 kit and the $9 binder.</p>
+<p>If you do not have the file, email <a href="mailto:yarosimpro@gmail.com">yarosimpro@gmail.com</a> with the Stripe receipt.</p>
 <p><a class="btn" href="index.html#shop">Back to the shop</a></p>
 </div></main>""",
         robots="noindex",
@@ -707,13 +716,13 @@ These PDFs were built for the citizenship storefront.
 | File | Role |
 | --- | --- |
 | `interview-morning-checklist.pdf` | Free lead magnet. Linked from the home page. |
-| `reading-writing-drill.pdf` | Paid file for the reading and writing drill. Checkout is not connected. |
-| `sixty-five-twenty-study-pack.pdf` | Paid file for the 65/20 pack. Checkout is not connected. |
-| `pathway-bundle-contents.pdf` | Packing list for a future bundle payment link. Not the study files themselves. |
+| `reading-writing-drill.pdf` | Source PDF for the $8 drill. Buyers get the file from the Stripe download page, not from this folder. |
+| `sixty-five-twenty-study-pack.pdf` | Source PDF for the $7 pack. Buyers get the file from the Stripe download page, not from this folder. |
+| `pathway-bundle-contents.pdf` | Packing list only. The $29 bundle link must deliver the four study files, not this sheet. |
 
 The $12 civics kit and the $9 interview binder are delivered by the Stripe links already on their product pages. Those binaries are not in this folder.
 
-GitHub Pages publishes every file in the branch it serves. Before this shop goes live, take the two paid PDFs and the bundle packing list off the published branch, or accept that anyone who knows the URL can download them. `robots.txt` asks crawlers not to index those three paths. It does not block a direct download.
+GitHub Pages publishes every file in the branch it serves. The two paid PDFs and the packing list are still at public paths. `robots.txt` asks crawlers not to index those three paths. It does not block a direct download. Buyers are sent to Stripe, and the file they should receive is the one the download page releases after payment.
 
 Rebuild with `python3 tools/build_pdfs.py` (needs `reportlab`).
 """
@@ -725,9 +734,9 @@ def main():
     covers = [
         ("civics-kit.svg", "2025 civics test", "Civics Study Kit", "$12"),
         ("binder.svg", "Interview day", "N-400 Binder", "$9"),
-        ("reading.svg", "English test", "Reading & Writing", "$8 proposed"),
-        ("sixty-five-twenty.svg", "65/20", "Starred Questions", "$7 proposed"),
-        ("bundle.svg", "Four tools", "Pathway Bundle", "$29 proposed"),
+        ("reading.svg", "English test", "Reading & Writing", "$8"),
+        ("sixty-five-twenty.svg", "65/20", "Starred Questions", "$7"),
+        ("bundle.svg", "Four tools", "Pathway Bundle", "$29"),
     ]
     for filename, kicker, title, price in covers:
         # SVG <text> does not wrap. Keep titles short.

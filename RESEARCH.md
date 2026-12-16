@@ -67,11 +67,11 @@ So published digital civics aids on that day were mostly under $16, with many fl
 | Interview morning checklist | $0 | Lead magnet. One page. | Email form is not connected. The PDF is linked on the homepage. |
 | 2025 Civics Study Kit | **$12** | Already the price on the live Stripe link. Inside the Etsy range above, near the higher study-guide asks ($8.99–$15.95) rather than the $3–$5 flashcard asks. The existing page says the file is an 8-week plan, five mock tests, worksheets, and an Excel tracker, which is more than a flashcard sheet. | Live link kept |
 | N-400 Interview Day Binder | **$9** | Already the price on the live Stripe link. The existing page describes a 12-page organizer, a different job from a question list. $9 is inside the range of study-guide asks on the Etsy results page. | Live link kept |
-| Reading and Writing Drill | **$8 proposed** | Narrower than a full civics set. Sits next to the $5.99–$8.99 study-guide asks on the Etsy results page. Not copied from a single competitor’s price. | `data-checkout="TODO"` |
-| 65/20 Civics Study Pack | **$7 proposed** | 20 questions, not 128. Below the $12 kit and above the cheapest flashcard asks. | `data-checkout="TODO"` |
-| Pathway Bundle | **$29 proposed** | $12 + $9 + $8 + $7 = $36 if bought separately. $29 is $7 under that sum. This discount is a proposal, not a price observed in the market. | `data-checkout="TODO"` |
+| Reading and Writing Drill | **$8** | Narrower than a full civics set. Sits next to the $5.99–$8.99 study-guide asks on the Etsy results page. Not copied from a single competitor’s price. Approved and live December 16, 2026. | https://buy.stripe.com/4gM7sLfeIapm5Zwavy2Jk1g |
+| 65/20 Civics Study Pack | **$7** | 20 questions, not 128. Below the $12 kit and above the cheapest flashcard asks. Approved and live December 16, 2026. | https://buy.stripe.com/9B68wP2rWcxudrY0UY2Jk1h |
+| Pathway Bundle | **$29** | $12 + $9 + $8 + $7 = $36 if bought separately. $29 is $7 under that sum. This discount was a proposal, not a price observed in the market. Approved and live December 16, 2026. | https://buy.stripe.com/dRmaEX5E81SQ5ZwfPS2Jk1i |
 
-Simon has to approve $8, $7, and $29 before any new payment link is created. The $12 and $9 prices should stay unless he wants those existing links changed.
+Simon approved $8, $7, and $29 on December 16, 2026. The $12 and $9 prices stay on their existing links.
 
 ## What this research does not say
 

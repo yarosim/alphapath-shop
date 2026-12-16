@@ -285,6 +285,7 @@ footer {
   gap: 18px;
 }
 footer a { color: var(--navy); }
+.foot a:not(.logo) { display: block; margin: 4px 0; }
 footer h2 { font-size: 1rem; }
 
 @media (min-width: 861px) {
