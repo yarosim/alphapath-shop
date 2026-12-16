@@ -1,4 +1,5 @@
 (function(){
+document.querySelectorAll('form#buyform').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();});});
 var grid=document.getElementById('grid');
 if(grid){var cards=[].slice.call(grid.children),cat='all',q=document.getElementById('q'),br=document.getElementById('brand'),so=document.getElementById('sort'),cnt=document.getElementById('count'),em=document.getElementById('empty');
  var orig=cards.slice();
@@ -13,7 +14,7 @@ if(grid){var cards=[].slice.call(grid.children),cat='all',q=document.getElementB
 }
 var main=document.getElementById('mainimg');
 document.querySelectorAll('.thumb').forEach(function(t){t.addEventListener('click',function(){main.src=t.dataset.src;document.querySelectorAll('.thumb').forEach(function(x){x.classList.remove('on')});t.classList.add('on');});});
-var V=window.VARIANTS,form=document.getElementById('buyform');
+var vEl=document.getElementById('variants'),V=vEl?JSON.parse(vEl.textContent):window.VARIANTS,form=document.getElementById('buyform');
 if(V&&form){var buy=document.getElementById('buy'),price=document.getElementById('price'),note=document.getElementById('buynote'),fb=form.dataset.fallback;
  function money(x){return x===0?'Free':'$'+x.toFixed(2)}
  function sel(){var o={};form.querySelectorAll('input[type=radio]:checked').forEach(function(i){o[i.dataset.opt]=i.value});return o}

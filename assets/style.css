@@ -51,3 +51,13 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;f
 
 .cbody{position:relative}.badge{display:inline-block;background:#e8a33d;color:#111;font-weight:700;font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px;margin-right:6px}
 .badge{align-self:flex-start;width:auto}
+
+/* v8: category accent colors moved from inline style attributes to data-a (CSP: no inline styles) */
+[data-a="e8a33d"]{--a:#e8a33d}
+[data-a="7aa35a"]{--a:#7aa35a}
+[data-a="4f7cff"]{--a:#4f7cff}
+[data-a="3fa7d6"]{--a:#3fa7d6}
+[data-a="d98b4a"]{--a:#d98b4a}
+[data-a="8b8fd6"]{--a:#8b8fd6}
+[data-a="2ec4a6"]{--a:#2ec4a6}
+.legalnav a{margin:0 6px}
