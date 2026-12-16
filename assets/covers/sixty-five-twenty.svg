@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t">
+<title id="t">Starred Questions</title>
+<rect width="800" height="600" fill="#1e3a5f"/>
+<rect x="36" y="36" width="728" height="528" fill="#f4efe6"/>
+<rect x="36" y="36" width="16" height="528" fill="#8a5a16"/>
+<text x="72" y="120" fill="#8a5a16" font-family="Georgia, serif" font-size="22" font-weight="700">65/20</text>
+<text x="72" y="220" fill="#1a2332" font-family="Georgia, serif" font-size="48" font-weight="700">Starred Questions</text>
+<text x="72" y="430" fill="#1e3a5f" font-family="Georgia, serif" font-size="28">$7 proposed</text>
+<text x="72" y="470" fill="#3f3a34" font-family="Georgia, serif" font-size="18">AlphaPath · printable study aid</text>
+</svg>

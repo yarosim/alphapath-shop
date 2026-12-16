@@ -1,9 +1,21 @@
 #!/usr/bin/env python3
-"""AlphaPath Shop static site generator (v8: privacy/terms pages + CSP; see ops/CHANGELOG.md. Based on v6: checkout-friction fixes, see ops/CHECKOUT-DIAGNOSIS-2026-12-15.md).
+"""RETIRED generator for the old multi-category AlphaPath storefront.
+
+The live pages are the citizenship storefront (see README.md). Running this
+file would overwrite those pages with the old catalog. It exits unless
+ALPHAPATH_ALLOW_LEGACY_BUILD=1 is set.
+"""
+import os, sys
+if os.environ.get("ALPHAPATH_ALLOW_LEGACY_BUILD") != "1":
+    sys.exit(
+        "build.py is retired. The shop is the citizenship storefront described in README.md. "
+        "Set ALPHAPATH_ALLOW_LEGACY_BUILD=1 only if you mean to regenerate the old multi-category site."
+    )
+"""AlphaPath Shop static site generator (v8: privacy/terms pages + CSP).
 Reads ../data/shopify-products.json + shopify-media.json (read-only exports of Shopify AlphaPath Digital),
 writes a static GitHub Pages site into this folder. Optional data/stripe-links.json maps Shopify variant GID -> Stripe Payment Link URL.
 """
-import json, os, re, html, datetime
+import json, re, html, datetime
 from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
