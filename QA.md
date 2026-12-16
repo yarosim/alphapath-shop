@@ -1,23 +1,18 @@
-# v9 QA (ALEX standard) 2026-12-16
-Scope: digital-only storefront (Simon, Dec 16: only products that can be delivered autonomously with $0 new spend). Physical Printify items hidden (archived, not deleted). 10 already-built money/business products migrated from the closing Shopify store (V7-SHIP, gated Dec 8, publish approved by Simon pt268u) onto Stripe + the alphapath-delivery Worker.
+# v9.1 QA (ALEX standard) 2026-12-16
+Scope: Simon approvals Dec 16 5:58 AM ET ("test purchse without money, auto tax all, turn off hidden payment links, use according to product line yaro security is for security related products and pns is all other") and 5:59 AM ET ("delete leftowvers on github and privacy and terms pages are good").
 
-## Catalog
-- Listed: 21 digital products (11 existing + 10 new), 8 categories (new: Money, Tax & Budget). 21/21 Buy buttons carry a unique live Stripe link; 21/21 links return HTTP 200.
-- Hidden: 67 physical items -> data/archived-physical.json (handle, title, Stripe links, Printify id). Undo: DIGITAL_ONLY = False in build.py and rebuild. Old product URLs (67) and 13 old collection URLs now show a noindex "no longer available" page with a link to the downloads, so old links and pins do not 404.
-- New products' delivery: 10 zips uploaded to Worker KV, SHA-256 of each read-back matches the box file (10/10). Worker catalog now 21 prices -> 21 skus; unit tests 23/23 pass on the new code; deployed bindings unchanged (FILES, REQUIRE_LIVE, RL, SIGNING_KEY, STRIPE_API_KEY); /health 200.
+Stripe (live acct_1RgFh9EJtdifHfsd), verified by re-listing all 588 payment links:
+- Automatic tax ON for 21/21 active AlphaPath digital links (11 older ones switched on).
+- 372 active physical-item links deactivated (active=false, none deleted); list in ops/deactivated-physical-links-2026-12-16.json. 0 active links still collect a shipping address. One archived item's link (Harper cutting board) was already inactive. Other stores' links (InvoiceChaser, Yaro Security site, Exodus Music, Family Table Farms, Steady Room, etc.) untouched.
+- Statement descriptor "PNS GLOBAL" set on payment_intent_data.statement_descriptor of the 20 non-security digital links. Card payments cannot use a full per-payment descriptor (Stripe docs: cards accept only a suffix, shown after the account prefix "YARO SECUR"), so card statements still read YARO SECURITY. Account settings unchanged.
 
-## Checks (headless Chrome, 390 px and 1440 px)
-- Pages tested: home, 2 categories, 3 product pages (1 new money, 1 existing faith, 1 new tools), FAQ, Delivery, Privacy, Terms, Thanks, 1 archived product stub, 1 old collection stub: 26 loads, all 200, 0 console errors or CSP violations, 0 broken images (cover SVGs included), 0 horizontal overflow.
-- Static link check: 116 HTML files, 0 broken local links (the only 2 flagged are /alphapath-shop/ absolute anchors on 404.html, valid on GitHub Pages).
-- CSP meta on 116/116 HTML pages (same policy as v8, no unsafe-inline).
-- Filters: fixed a pre-existing bug (v8 too) where category/search filters set hidden but cards stayed visible (.card display:flex beat [hidden]). Now: Money filter shows 8, search "prayer" shows 1, empty-state message shows on no match.
-- Sitemap: 34 URLs (home, FAQ, Delivery, Privacy, Terms, 8 categories, 21 products); stubs are noindex and not in the sitemap.
+Site:
+- Product pages: security product (First Blue-Team Home Lab) says "Security product, sold by Yaro Security... billed as YARO SECURITY"; the other 20 say "Sold by PNS Global LLC. Payments are processed through our Stripe account, so checkout and your card statement currently read YARO SECURITY."
+- FAQ billing answer updated the same way.
+- privacy.html and terms.html: approved by Simon; no draft markers existed on the pages. Only factual edits: seller by product line, digital-only wording (physical/Printify/shipping-address text removed), "Shipping & returns" link text -> "Delivery & refunds", earlier printed orders kept covered. Last updated Dec 16, 2026.
+- Blue-team PDF: "(c) 2026 PNS Global LLC" -> "(c) 2026 Yaro Security" (one line, text diff shows only that line); uploaded to Worker KV, read-back SHA-256 e1353b6f... matches. Contact email pnsgloballlc@gmail.com left as is.
+- The 10 V7-SHIP products already say PNS Global LLC (correct). Other older files carry no seller name.
+- .github removed locally so it does not come back.
 
-## Scores
-Links 9.5 | Buy buttons 10 | Images 9 (new covers are SVG wrappers around WebP because the GitHub connector writes text only; social og:image for those 10 is SVG, which some networks do not preview) | Mobile 9.5 | Console 10 | Delivery 9 (paid live download path still untested; needs the approved $7 test) | Content 9 (disclaimers present; new files say "made by PNS Global LLC" while billing reads YARO SECURITY)
-Overall 9.3
-
-## Open (need Simon)
-- Security-gate item 4: automatic tax still OFF on the 11 older digital links (ON for the 10 new ones); live paid download path untested until the approved $7 test runs.
-- Seller name: new files credit PNS Global LLC; checkout/billing shows YARO SECURITY.
-- Physical Stripe payment links are still active in Stripe (only hidden from the shop). Deactivating them is a Stripe change: Simon's call.
+Checks (headless Chrome 390 px and 1440 px, 13 pages x 2): all 200, 0 console/CSP errors, 0 broken images, 0 horizontal overflow. 116 HTML files, 0 broken local links (2 flagged are absolute anchors on 404.html, valid live). CSP meta on 116/116. 21/21 Buy links.
+Scores: Links 9.5 | Buy 10 | Images 9 | Mobile 9.5 | Console 10 | Content 9 | Delivery 9 (live paid/$0 download still untested until the free test runs). Overall 9.3.

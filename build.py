@@ -359,7 +359,8 @@ for c in catalog:
         buy_href, buy_txt, buy_note, price_txt = dv['stripe_link'], 'Buy now · ' + money(dv['price']), 'Secure checkout by Stripe.', money(dv['price'])
     else:
         buy_href, buy_txt, buy_note, price_txt = '#', 'Buy now', '', (price_label(c) if len(c['variants']) > 1 else money(c['min_price']))
-    billing = '<p class="small muted" id="billing">Payments are billed as <b>YARO SECURITY</b>, the billing name for AlphaPath Shop orders. It appears that way at checkout and on your card statement. Questions: <a href="mailto:yarosimpro@gmail.com">yarosimpro@gmail.com</a>.</p>'
+    billing = ('<p class="small muted" id="billing">Security product, sold by <b>Yaro Security</b>. Payments are billed as <b>YARO SECURITY</b>, which appears at checkout and on your card statement. Questions: <a href="mailto:yarosimpro@gmail.com">yarosimpro@gmail.com</a>.</p>' if c['brand'] == 'cyber'
+               else '<p class="small muted" id="billing">Sold by <b>PNS Global LLC</b>. Payments are processed through our Stripe account, so checkout and your card statement currently read <b>YARO SECURITY</b>. Questions: <a href="mailto:yarosimpro@gmail.com">yarosimpro@gmail.com</a>.</p>')
     rel = [x for x in by_brand[c['brand']] if x is not c][:4]
     ld = {'@context': 'https://schema.org', '@type': 'Product', 'name': c['title'], 'image': [img_abs(x['url'], 1200) for x in c['images'][:3]],
           'brand': {'@type': 'Brand', 'name': b[0]}, 'sku': c['variants'][0]['sku'] or c['handle'],
@@ -392,7 +393,7 @@ faq = [('How do I pay?', 'Checkout is handled by Stripe. You can pay with major 
  ('What format are the files?', 'Each product page lists its format. Spreadsheets are .xlsx files with no macros, tested in LibreOffice; Excel and Google Sheets have not been tested for every product. Journals, workbooks and checklists are PDFs you can print at home. Multi-file products come as one .zip file.'),
  ('How do digital downloads work?', 'After you pay, Stripe sends you straight to our secure download page. We verify the payment with Stripe before any file is released, and each download link works for 10 minutes. Bookmark the page: you can come back to it for 30 days and get fresh links.'),
  ('I paid but did not get my download', 'Open the page Stripe sent you to after payment and refresh it. If that fails, email yarosimpro@gmail.com with your Stripe receipt and we will resend your file.'),
- ('What name will appear on my receipt and card statement?', 'Payments for AlphaPath Shop are processed under the billing name YARO SECURITY, so checkout, your Stripe receipt and your card statement all read YARO SECURITY. If you are unsure about a charge, email yarosimpro@gmail.com.'),
+ ('What name will appear on my receipt and card statement?', 'Security products are sold by Yaro Security. All other products are sold by PNS Global LLC. Payments are processed through our Stripe account, so checkout, your Stripe receipt and your card statement currently read YARO SECURITY for every order. If you are unsure about a charge, email yarosimpro@gmail.com.'),
  ('Can I share or resell the files?', 'Files are for your own personal or business use. Please do not resell or redistribute them.'),
  ('Is this tax, legal or financial advice?', 'No. Our tax, rental, budget and bid tools are templates and estimates for education and record keeping. Confirm current rules with a qualified professional before you file or sign anything.'),
  ('Which Bible translation do the faith journals use?', 'Our faith journals quote the King James Version (KJV), which is in the public domain, with the reference printed next to each verse.')]
