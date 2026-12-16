@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /products/reading-writing-drill.pdf
+Disallow: /products/sixty-five-twenty-study-pack.pdf
+Disallow: /products/pathway-bundle-contents.pdf
+
 Sitemap: https://yarosim.github.io/alphapath-shop/sitemap.xml

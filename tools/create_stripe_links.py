@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+"""RETIRED. Do not create Stripe links from the old catalog.
+
+Payment links for the citizenship rebrand are listed in GO-LIVE.md.
+This script used to create a link for every variant in data/catalog.json.
+"""
+import sys
+sys.exit("create_stripe_links.py is retired. Read GO-LIVE.md before creating any Stripe payment link. Do not run this against the old catalog.")
+
 """Create Stripe Products, Prices and Payment Links for every paid variant in data/catalog.json.
 DRY RUN BY DEFAULT. Nothing is created unless you pass --live AND set STRIPE_SECRET_KEY.
 Needs Simon's approval before any live run (creates objects in his Stripe account).
