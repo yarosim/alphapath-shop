@@ -53,9 +53,9 @@ Unchanged, and still what the pages say:
 
 GitHub Pages will serve these files to anyone who knows the path:
 
-- `/products/reading-writing-drill.pdf`
-- `/products/sixty-five-twenty-study-pack.pdf`
 - `/products/pathway-bundle-contents.pdf`
+
+The two paid PDFs (`reading-writing-drill.pdf`, `sixty-five-twenty-study-pack.pdf`) were removed from this folder on December 28, 2026, so they can no longer be downloaded without paying. Build them locally with `tools/build_pdfs.py`; `.gitignore` keeps them out of the site.
 
 `robots.txt` asks crawlers not to index them. That does not block a direct download. Buyers are pointed at Stripe, and the copy they should use is the one the download page releases after payment. The free checklist is meant to stay public.
 
